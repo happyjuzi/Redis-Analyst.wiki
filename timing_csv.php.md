@@ -9,3 +9,13 @@ timing_csv.php
 
 -f 结果文件名称，将结果文件存储到csv目录下，如 -f juzi.csv,则结果文件路径为 csv/juzi.csv
    
+##范例
+
+rdb -c memory ~/Downloads/dump02.rdb.bak | php ~/html/Redis-Analyst/timing_csv.php -d "#" -f yuancj.csv
+
+*结果文件格式如下：*
+
+    0,hash,"u#3916748219418852",183,ziplist,7,14
+    0,hash,"u#3926244827695419",183,ziplist,7,14
+    0,hash,"c#1774262",150,ziplist,4,19
+
