@@ -9,6 +9,8 @@ timing_csv.php
 
 -f 结果文件名称，将结果文件存储到csv目录下，如 -f juzi.csv,则结果文件路径为 csv/juzi.csv
    
+-s redis server id, 数字类型，主要用于区分不同redis实例
+
 ##范例
 
 rdb -c memory ~/Downloads/dump02.rdb.bak | php ~/html/Redis-Analyst/timing_csv.php -d "#" -f yuancj.csv
