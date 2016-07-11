@@ -16,6 +16,7 @@ create_csv.php
 ##范例
 
 rdb -c memory ~/Downloads/dump02.rdb.bak >> /demo.csv 
+
 php ~/html/Redis-Analyst/create_csv.php -i /demo.csv -d "#" -f juzi.csv 
 
 *结果文件格式如下：*
